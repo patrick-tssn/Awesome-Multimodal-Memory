@@ -103,6 +103,7 @@ Table of Contents
 - VideoAgent: Long-form Video Understanding with Large Language Model as Agent `Arxiv 2403`
 - VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding `ECCV2024`
 - DrVideo: Document Retrieval Based Long Video Understanding `Arxiv 2024-06`
+- [Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory](https://arxiv.org/abs/2607.05511) `Arxiv 2026-07` [[Code]](https://github.com/Clare-Nie/Light-Omni)
 
 
 
@@ -440,6 +441,7 @@ Table of Contents
 - RAG-Driver: Generalisable Driving Explanations with Retrieval-Augmented In-Context Learning in Multi-Modal Large Language Model  `Arxiv 2024-01`
 - Wiki-LLaVA: Hierarchical Retrieval-Augmented Generation for Multimodal LLMs `Arxiv 2024-04`
 - Reminding Multimodal Large Language Models of Object-aware Knowledge with Retrieved Tags `Arxiv 2024-06`
+- [PersonaVLM: Long-Term Personalized Multimodal LLMs](https://arxiv.org/abs/2604.13074) `CVPR 2026` [[Code]](https://github.com/MiG-NJU/PersonaVLM)
 
 ### 3.6 Retrieval-Augmented Multimodal Agent
 
