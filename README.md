@@ -104,6 +104,7 @@ Table of Contents
 - VideoAgent: A Memory-augmented Multimodal Agent for Video Understanding `ECCV2024`
 - DrVideo: Document Retrieval Based Long Video Understanding `Arxiv 2024-06`
 - [Light-Omni: Reflex over Reasoning in Agentic Video Understanding with Long-Term Memory](https://arxiv.org/abs/2607.05511) `Arxiv 2026-07` [[Code]](https://github.com/Clare-Nie/Light-Omni)
+- [Programmatic Multimodal Memory: Learning to Read Long Videos with Code](https://arxiv.org/abs/2611.41408) `Arxiv 2026-11` [[Code]](https://github.com/Shadow-Weave/PMM)
 
 
 
