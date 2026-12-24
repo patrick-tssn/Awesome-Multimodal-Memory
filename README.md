@@ -430,6 +430,7 @@ Table of Contents
 #### 3.3.2 VideoQA
 
 - Retrieving-to-Answer: Zero-Shot Video Question Answering with Frozen Large Language Models `Arxiv 2023-06`
+- [MemoryCard: Topic-Aware Multi-Modal Clue Compression for Long-Video Question Answering](https://aclanthology.org/2026.emnlp-main.553/) `EMNLP 2026` [[Code]](https://github.com/NEUIR/MemoryCard) [[Project]](https://neuir.github.io/MemoryCard/)
 
 ### 3.4 External 3D Knowledge/Memory
 
